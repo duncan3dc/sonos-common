@@ -40,5 +40,11 @@
             "vendor/bin/infection --min-covered-msi=100",
             "@composer validate --strict"
         ]
+    },
+    "config": {
+        "allow-plugins": {
+            "infection/extension-installer": true,
+            "ocramius/package-versions": true
+        }
     }
 }
