@@ -2,7 +2,7 @@
 Some utilities and interfaces for Sonos code in PHP
 
 [![release](https://poser.pugx.org/duncan3dc/sonos-common/version.svg)](https://packagist.org/packages/duncan3dc/sonos-common)
-[![build](https://github.com/duncan3dc/sonos-common/workflows/.github/workflows/buildcheck.yml/badge.svg?branch=main)](https://github.com/duncan3dc/sonos-common/actions?query=branch%3Amain+workflow%3A.github%2Fworkflows%2Fbuildcheck.yml)
+[![build](https://github.com/duncan3dc/sonos-common/workflows/.github/workflows/buildcheck.yaml/badge.svg?branch=main)](https://github.com/duncan3dc/sonos-common/actions?query=branch%3Amain+workflow%3A.github%2Fworkflows%2Fbuildcheck.yaml)
 [![coverage](https://codecov.io/gh/duncan3dc/sonos-common/graph/badge.svg)](https://codecov.io/gh/duncan3dc/sonos-common)
 
 
@@ -29,5 +29,5 @@ $ composer require duncan3dc/sonos-common
 
 ## Where to get help
 Found a bug? Got a question? Just not sure how something works?  
-Please [create an issue](//github.com/duncan3dc/sonos-common/issues) and I'll do my best to help out.  
-Alternatively you can catch me on [Twitter](https://twitter.com/duncan3dc)
+Please [create an issue](https://github.com/duncan3dc/sonos-common/issues) and I'll do my best to help out.  
+Alternatively you can connect with me on [LinkedIn](https://linkedin.com/in/duncan3dc)
